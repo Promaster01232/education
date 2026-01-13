@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - AI Learning Platform</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="admin-page">
+    <!-- Admin Sidebar -->
+    <div class="admin-sidebar">
+        <div class="admin-logo">
+            <i class="fas fa-brain"></i>
+            <span>Admin Panel</span>
+        </div>
+        
+        <div class="admin-user">
+            <div class="admin-avatar">
+                <i class="fas fa-user-shield"></i>
+            </div>
+            <div class="admin-info">
+                <h3>Administrator</h3>
+                <p>admin@ailearning.com</p>
+            </div>
+        </div>
+
+        <ul class="admin-menu">
+            <li><a href="#dashboard" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+            <li><a href="#users"><i class="fas fa-users"></i> Users</a></li>
+            <li><a href="#courses"><i class="fas fa-book"></i> Courses</a></li>
+            <li><a href="#tests"><i class="fas fa-file-alt"></i> Tests</a></li>
+            <li><a href="#content"><i class="fas fa-video"></i> Content</a></li>
+            <li><a href="#ai"><i class="fas fa-robot"></i> AI Analytics</a></li>
+            <li><a href="#reports"><i class="fas fa-chart-bar"></i> Reports</a></li>
+            <li><a href="#settings"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+
+        <div class="admin-logout">
+            <a href="index.html">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="admin-main">
+        <!-- Top Bar -->
+        <div class="admin-topbar">
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search...">
+            </div>
+            <div class="topbar-actions">
+                <button class="notifications">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge">3</span>
+                </button>
+                <button class="messages">
+                    <i class="fas fa-envelope"></i>
+                    <span class="badge">5</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dashboard Content -->
+        <div class="admin-content" id="dashboard">
+            <div class="admin-header">
+                <h1>Admin Dashboard</h1>
+                <p>Platform overview and analytics</p>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #4CAF50;">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>Total Users</h3>
+                        <p class="stat-number" id="total-users">2,450</p>
+                        <span class="stat-change positive">+12% this month</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #2196F3;">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>Active Courses</h3>
+                        <p class="stat-number" id="active-courses">45</p>
+                        <span class="stat-change positive">+5% this month</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #FF9800;">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>AI Tutor Sessions</h3>
+                        <p class="stat-number" id="ai-sessions">5,678</p>
+                        <span class="stat-change positive">+25% this month</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #9C27B0;">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>Platform Revenue</h3>
+                        <p class="stat-number">$12,450</p>
+                        <span class="stat-change positive">+18% this month</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts -->
+            <div class="admin-charts">
+                <div class="chart-card">
+                    <h3><i class="fas fa-chart-line"></i> User Growth</h3>
+                    <div class="chart-placeholder">
+                        <!-- Chart would go here -->
+                        <p>User growth chart over time</p>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h3><i class="fas fa-pie-chart"></i> Course Enrollment</h3>
+                    <div class="chart-placeholder">
+                        <!-- Chart would go here -->
+                        <p>Course enrollment distribution</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="recent-activity">
+                <h3><i class="fas fa-history"></i> Recent Platform Activity</h3>
+                <div class="activity-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Action</th>
+                                <th>Time</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>John Doe</td>
+                                <td>Completed Mathematics Course</td>
+                                <td>10:30 AM</td>
+                                <td><span class="status completed">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>Sarah Smith</td>
+                                <td>Started AI Tutor Session</td>
+                                <td>9:45 AM</td>
+                                <td><span class="status in-progress">In Progress</span></td>
+                            </tr>
+                            <tr>
+                                <td>Mike Johnson</td>
+                                <td>New Registration</td>
+                                <td>9:15 AM</td>
+                                <td><span class="status new">New</span></td>
+                            </tr>
+                            <tr>
+                                <td>Emma Wilson</td>
+                                <td>Test Submission</td>
+                                <td>8:30 AM</td>
+                                <td><span class="status completed">Scored 92%</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="quick-actions">
+                <h3><i class="fas fa-bolt"></i> Quick Actions</h3>
+                <div class="action-buttons">
+                    <button class="action-btn">
+                        <i class="fas fa-plus"></i> Add New Course
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-user-plus"></i> Add User
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-question-circle"></i> View Support Tickets
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-chart-bar"></i> Generate Report
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Users Management -->
+        <div class="admin-content" id="users" style="display: none;">
+            <div class="admin-header">
+                <h1>User Management</h1>
+                <p>Manage platform users and permissions</p>
+            </div>
+
+            <div class="user-management">
+                <!-- User management interface would go here -->
+            </div>
+        </div>
+
+        <!-- Courses Management -->
+        <div class="admin-content" id="courses" style="display: none;">
+            <div class="admin-header">
+                <h1>Course Management</h1>
+                <p>Create and manage courses</p>
+            </div>
+
+            <div class="course-management">
+                <!-- Course management interface would go here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

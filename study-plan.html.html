@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Plan - Personalized Learning</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>AI Study Plan</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="study-plan.html" class="active"><i class="fas fa-calendar-alt"></i> Study Plan</a></li>
+                <li><a href="ai-tutor.html"><i class="fas fa-robot"></i> AI Tutor</a></li>
+                <li><a href="courses.html"><i class="fas fa-book"></i> Courses</a></li>
+                <li><a href="tests.html"><i class="fas fa-file-alt"></i> Tests</a></li>
+                <li><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="study-plan-container">
+        <!-- Plan Header -->
+        <div class="plan-header">
+            <h1>Your AI-Powered Study Plan</h1>
+            <p>Personalized daily schedule based on your goals and progress</p>
+        </div>
+
+        <!-- Plan Overview -->
+        <div class="plan-overview">
+            <div class="overview-card">
+                <div class="overview-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <div class="overview-content">
+                    <h3>Current Goal</h3>
+                    <p id="current-goal">Mathematics Mastery - 90% Score</p>
+                    <span class="goal-date">Target: Dec 15, 2024</span>
+                </div>
+            </div>
+            <div class="overview-card">
+                <div class="overview-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="overview-content">
+                    <h3>Progress</h3>
+                    <div class="progress-info">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 65%"></div>
+                        </div>
+                        <span class="progress-percent">65% Complete</span>
+                    </div>
+                </div>
+            </div>
+            <div class="overview-card">
+                <div class="overview-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <div class="overview-content">
+                    <h3>Study Streak</h3>
+                    <p class="streak-days" id="streak-days">7 Days</p>
+                    <span class="streak-text">Keep going! 🔥</span>
+                </div>
+            </div>
+            <div class="overview-card">
+                <div class="overview-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="overview-content">
+                    <h3>Today's Study Time</h3>
+                    <p class="study-time" id="study-time">2h 30m</p>
+                    <span class="time-remaining">Remaining: 1h 30m</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plan Tabs -->
+        <div class="plan-tabs">
+            <button class="plan-tab active" data-tab="daily">Daily Plan</button>
+            <button class="plan-tab" data-tab="weekly">Weekly Plan</button>
+            <button class="plan-tab" data-tab="monthly">Monthly View</button>
+            <button class="plan-tab" data-tab="goals">Goals & Targets</button>
+            <button class="plan-tab" id="generate-plan">
+                <i class="fas fa-magic"></i> Generate New Plan
+            </button>
+        </div>
+
+        <!-- Daily Plan -->
+        <div class="plan-content active" id="daily-plan">
+            <div class="daily-header">
+                <h2><i class="fas fa-calendar-day"></i> Today's Schedule</h2>
+                <div class="date-controls">
+                    <button id="prev-day"><i class="fas fa-chevron-left"></i></button>
+                    <span id="current-date">October 26, 2024</span>
+                    <button id="next-day"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div class="daily-timeline">
+                <div class="timeline-item completed">
+                    <div class="timeline-time">09:00 - 10:00</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Mathematics Practice</h3>
+                            <span class="status-badge completed">Completed</span>
+                        </div>
+                        <p>Algebra: Quadratic Equations</p>
+                        <div class="timeline-actions">
+                            <button class="btn-review">
+                                <i class="fas fa-redo"></i> Review
+                            </button>
+                            <button class="btn-notes">
+                                <i class="fas fa-sticky-note"></i> Notes
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item in-progress">
+                    <div class="timeline-time">11:00 - 12:30</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Physics Chapter</h3>
+                            <span class="status-badge in-progress">In Progress</span>
+                        </div>
+                        <p>Newton's Laws of Motion</p>
+                        <div class="timeline-actions">
+                            <button class="btn-start" onclick="window.location.href='courses.html'">
+                                <i class="fas fa-play"></i> Continue
+                            </button>
+                            <button class="btn-reschedule">
+                                <i class="fas fa-clock"></i> Reschedule
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item upcoming">
+                    <div class="timeline-time">14:00 - 15:00</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>English Practice</h3>
+                            <span class="status-badge upcoming">Upcoming</span>
+                        </div>
+                        <p>Grammar: Tenses & Articles</p>
+                        <div class="timeline-actions">
+                            <button class="btn-start" onclick="window.location.href='courses.html'">
+                                <i class="fas fa-play"></i> Start
+                            </button>
+                            <button class="btn-snooze">
+                                <i class="fas fa-clock"></i> Snooze
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item break">
+                    <div class="timeline-time">15:00 - 15:30</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Break Time</h3>
+                            <span class="status-badge break">Break</span>
+                        </div>
+                        <p>Take a 30-minute break. Relax and recharge.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item upcoming">
+                    <div class="timeline-time">16:00 - 17:30</div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Practice Test</h3>
+                            <span class="status-badge upcoming">Upcoming</span>
+                        </div>
+                        <p>Mathematics Topic Test - Algebra</p>
+                        <div class="timeline-actions">
+                            <button class="btn-start" onclick="window.location.href='tests.html'">
+                                <i class="fas fa-play"></i> Start Test
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="daily-stats">
+                <div class="stat-card">
+                    <h3><i class="fas fa-check-circle"></i> Completed</h3>
+                    <p class="stat-number">2 sessions</p>
+                </div>
+                <div class="stat-card">
+                    <h3><i class="fas fa-clock"></i> Time Spent</h3>
+                    <p class="stat-number">2h 30m</p>
+                </div>
+                <div class="stat-card">
+                    <h3><i class="fas fa-bolt"></i> Productivity</h3>
+                    <p class="stat-number">85%</p>
+                </div>
+                <div class="stat-card">
+                    <h3><i class="fas fa-trophy"></i> Points Earned</h3>
+                    <p class="stat-number">150</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Weekly Plan -->
+        <div class="plan-content" id="weekly-plan">
+            <div class="weekly-header">
+                <h2><i class="fas fa-calendar-week"></i> This Week's Plan</h2>
+                <div class="week-navigation">
+                    <button id="prev-week"><i class="fas fa-chevron-left"></i> Previous Week</button>
+                    <span id="current-week">Week 43, 2024</span>
+                    <button id="next-week">Next Week <i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div class="weekly-calendar">
+                <!-- Weekly calendar will be generated here -->
+            </div>
+        </div>
+
+        <!-- Goals Section -->
+        <div class="plan-content" id="goals-section">
+            <div class="goals-header">
+                <h2><i class="fas fa-bullseye"></i> Learning Goals</h2>
+                <button id="add-goal" class="btn-add-goal">
+                    <i class="fas fa-plus"></i> Add New Goal
+                </button>
+            </div>
+
+            <div class="goals-grid">
+                <div class="goal-card">
+                    <div class="goal-header">
+                        <h3>Mathematics Mastery</h3>
+                        <span class="goal-priority high">High Priority</span>
+                    </div>
+                    <p>Complete Algebra and Calculus courses with 90%+ scores</p>
+                    <div class="goal-progress">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 65%"></div>
+                        </div>
+                        <span class="progress-text">65% Complete</span>
+                    </div>
+                    <div class="goal-deadline">
+                        <i class="fas fa-calendar"></i>
+                        <span>Target: Dec 15, 2024</span>
+                    </div>
+                    <div class="goal-actions">
+                        <button class="btn-edit-goal">Edit</button>
+                        <button class="btn-track-goal">Track</button>
+                    </div>
+                </div>
+
+                <div class="goal-card">
+                    <div class="goal-header">
+                        <h3>Physics Fundamentals</h3>
+                        <span class="goal-priority medium">Medium Priority</span>
+                    </div>
+                    <p>Master Mechanics and Thermodynamics concepts</p>
+                    <div class="goal-progress">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 40%"></div>
+                        </div>
+                        <span class="progress-text">40% Complete</span>
+                    </div>
+                    <div class="goal-deadline">
+                        <i class="fas fa-calendar"></i>
+                        <span>Target: Nov 30, 2024</span>
+                    </div>
+                    <div class="goal-actions">
+                        <button class="btn-edit-goal">Edit</button>
+                        <button class="btn-track-goal">Track</button>
+                    </div>
+                </div>
+
+                <div class="goal-card">
+                    <div class="goal-header">
+                        <h3>Programming Skills</h3>
+                        <span class="goal-priority low">Low Priority</span>
+                    </div>
+                    <p>Learn Python programming basics</p>
+                    <div class="goal-progress">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 25%"></div>
+                        </div>
+                        <span class="progress-text">25% Complete</span>
+                    </div>
+                    <div class="goal-deadline">
+                        <i class="fas fa-calendar"></i>
+                        <span>Target: Jan 15, 2025</span>
+                    </div>
+                    <div class="goal-actions">
+                        <button class="btn-edit-goal">Edit</button>
+                        <button class="btn-track-goal">Track</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Plan Generator -->
+        <div class="ai-plan-generator">
+            <div class="generator-header">
+                <i class="fas fa-robot"></i>
+                <h2>Generate New Study Plan</h2>
+            </div>
+            <div class="generator-form">
+                <div class="form-group">
+                    <label for="goal-type">Primary Goal:</label>
+                    <select id="goal-type">
+                        <option value="exam">Exam Preparation</option>
+                        <option value="course">Course Completion</option>
+                        <option value="skill">Skill Development</option>
+                        <option value="revision">Revision</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="study-hours">Daily Study Hours:</label>
+                    <input type="range" id="study-hours" min="1" max="8" value="3">
+                    <span id="hours-value">3 hours/day</span>
+                </div>
+                <div class="form-group">
+                    <label for="study-days">Days per Week:</label>
+                    <input type="range" id="study-days" min="3" max="7" value="5">
+                    <span id="days-value">5 days/week</span>
+                </div>
+                <div class="form-group">
+                    <label for="start-date">Start Date:</label>
+                    <input type="date" id="start-date">
+                </div>
+                <div class="form-group">
+                    <label for="target-date">Target Date:</label>
+                    <input type="date" id="target-date">
+                </div>
+                <button id="generate-ai-plan" class="btn-generate-plan">
+                    <i class="fas fa-magic"></i> Generate AI Study Plan
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/study-plan.js"></script>
+</body>
+</html>

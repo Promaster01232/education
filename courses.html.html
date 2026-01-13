@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - AI Learning Platform</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>Courses</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="courses.html" class="active"><i class="fas fa-book"></i> Courses</a></li>
+                <li><a href="ai-tutor.html"><i class="fas fa-robot"></i> AI Tutor</a></li>
+                <li><a href="tests.html"><i class="fas fa-file-alt"></i> Tests</a></li>
+                <li><a href="study-plan.html"><i class="fas fa-calendar-alt"></i> Study Plan</a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="courses-container">
+        <div class="courses-header">
+            <h1>Explore Our Courses</h1>
+            <p>AI-powered personalized learning paths for every student</p>
+            
+            <div class="search-filter">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="course-search" placeholder="Search courses, subjects, or topics...">
+                </div>
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="school">School (1-12)</option>
+                    <option value="competitive">Competitive Exams</option>
+                    <option value="college">College/University</option>
+                    <option value="professional">Professional</option>
+                </select>
+                <select id="level-filter">
+                    <option value="all">All Levels</option>
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="categories">
+            <h2>Popular Categories</h2>
+            <div class="category-tags">
+                <button class="category-tag active" data-category="all">All</button>
+                <button class="category-tag" data-category="mathematics">Mathematics</button>
+                <button class="category-tag" data-category="science">Science</button>
+                <button class="category-tag" data-category="programming">Programming</button>
+                <button class="category-tag" data-category="english">English</button>
+                <button class="category-tag" data-category="jee">JEE Preparation</button>
+                <button class="category-tag" data-category="neet">NEET Preparation</button>
+                <button class="category-tag" data-category="upsc">UPSC Preparation</button>
+            </div>
+        </div>
+
+        <div class="courses-grid" id="courses-grid">
+            <!-- Courses will be loaded dynamically -->
+        </div>
+
+        <!-- Featured Courses -->
+        <div class="featured-courses">
+            <h2><i class="fas fa-star"></i> Featured Courses</h2>
+            <div class="featured-grid">
+                <div class="course-card featured">
+                    <div class="course-badge">Featured</div>
+                    <div class="course-image" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>Advanced Mathematics</h3>
+                        <p class="course-description">Master Calculus, Algebra, Geometry with AI-powered practice</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 40 hours</span>
+                            <span><i class="fas fa-video"></i> 120 lectures</span>
+                            <span><i class="fas fa-signal"></i> Advanced</span>
+                        </div>
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>4.5 (1,200 students)</span>
+                        </div>
+                        <button class="btn-enroll" onclick="window.location.href='course-detail.html'">Enroll Now</button>
+                    </div>
+                </div>
+
+                <div class="course-card featured">
+                    <div class="course-badge">Popular</div>
+                    <div class="course-image" style="background: linear-gradient(135deg, #00ff9d, #00b8ff);">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>AI for Everyone</h3>
+                        <p class="course-description">Learn AI basics, machine learning, and applications</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 30 hours</span>
+                            <span><i class="fas fa-video"></i> 80 lectures</span>
+                            <span><i class="fas fa-signal"></i> Beginner</span>
+                        </div>
+                        <div class="course-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>5.0 (2,500 students)</span>
+                        </div>
+                        <button class="btn-enroll" onclick="window.location.href='course-detail.html'">Enroll Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recommended for You -->
+        <div class="recommended-section">
+            <h2><i class="fas fa-magic"></i> AI Recommended for You</h2>
+            <div class="recommended-grid" id="recommended-courses">
+                <!-- AI recommended courses will be loaded here -->
+            </div>
+        </div>
+
+        <!-- Learning Paths -->
+        <div class="learning-paths">
+            <h2><i class="fas fa-road"></i> Learning Paths</h2>
+            <div class="paths-grid">
+                <div class="path-card">
+                    <h3>School Student Path</h3>
+                    <p>Complete curriculum from class 1 to 12 with AI support</p>
+                    <ul>
+                        <li>✓ Mathematics Mastery</li>
+                        <li>✓ Science Foundation</li>
+                        <li>✓ Language Skills</li>
+                        <li>✓ Exam Preparation</li>
+                    </ul>
+                    <button class="btn-path">Start Path</button>
+                </div>
+                <div class="path-card">
+                    <h3>JEE/NEET Aspirant</h3>
+                    <p>Complete preparation for engineering/medical exams</p>
+                    <ul>
+                        <li>✓ Physics Crash Course</li>
+                        <li>✓ Chemistry Mastery</li>
+                        <li>✓ Mathematics Practice</li>
+                        <li>✓ Mock Test Series</li>
+                    </ul>
+                    <button class="btn-path">Start Path</button>
+                </div>
+                <div class="path-card">
+                    <h3>Career Development</h3>
+                    <p>Skills for professional growth and job readiness</p>
+                    <ul>
+                        <li>✓ Programming Skills</li>
+                        <li>✓ Communication Skills</li>
+                        <li>✓ Interview Preparation</li>
+                        <li>✓ Career Guidance</li>
+                    </ul>
+                    <button class="btn-path">Start Path</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/courses.js"></script>
+</body>
+</html>

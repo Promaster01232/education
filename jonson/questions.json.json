@@ -1,0 +1,169 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "testId": 1,
+      "type": "mcq",
+      "difficulty": "easy",
+      "subject": "mathematics",
+      "topic": "Algebra",
+      "text": "Solve for x: 2x + 5 = 15",
+      "options": ["x = 5", "x = 10", "x = 7.5", "x = 20"],
+      "correctAnswer": 0,
+      "explanation": "Subtract 5 from both sides: 2x = 10, then divide by 2: x = 5",
+      "points": 1,
+      "timeLimit": 60
+    },
+    {
+      "id": 2,
+      "testId": 1,
+      "type": "mcq",
+      "difficulty": "medium",
+      "subject": "mathematics",
+      "topic": "Algebra",
+      "text": "What is the solution to x² - 5x + 6 = 0?",
+      "options": ["x = 2, 3", "x = -2, -3", "x = 1, 6", "x = -1, -6"],
+      "correctAnswer": 0,
+      "explanation": "Factor the quadratic: (x-2)(x-3)=0, so x=2 or x=3",
+      "points": 2,
+      "timeLimit": 90
+    },
+    {
+      "id": 3,
+      "testId": 1,
+      "type": "mcq",
+      "difficulty": "easy",
+      "subject": "mathematics",
+      "topic": "Algebra",
+      "text": "Simplify: 3(x + 4) - 2(x - 1)",
+      "options": ["x + 14", "x + 10", "5x + 10", "x + 2"],
+      "correctAnswer": 0,
+      "explanation": "3(x+4) = 3x+12, -2(x-1) = -2x+2, sum: x+14",
+      "points": 1,
+      "timeLimit": 60
+    },
+    {
+      "id": 4,
+      "testId": 2,
+      "type": "mcq",
+      "difficulty": "medium",
+      "subject": "physics",
+      "topic": "Mechanics",
+      "text": "What is the SI unit of force?",
+      "options": ["Newton", "Joule", "Watt", "Pascal"],
+      "correctAnswer": 0,
+      "explanation": "Force is measured in Newtons (N)",
+      "points": 1,
+      "timeLimit": 45
+    },
+    {
+      "id": 5,
+      "testId": 2,
+      "type": "mcq",
+      "difficulty": "hard",
+      "subject": "physics",
+      "topic": "Mechanics",
+      "text": "A car accelerates from 0 to 60 km/h in 5 seconds. What is its acceleration?",
+      "options": ["3.33 m/s²", "12 m/s²", "6.67 m/s²", "10 m/s²"],
+      "correctAnswer": 0,
+      "explanation": "60 km/h = 16.67 m/s, acceleration = (16.67 - 0)/5 = 3.33 m/s²",
+      "points": 3,
+      "timeLimit": 120
+    },
+    {
+      "id": 6,
+      "testId": 3,
+      "type": "mcq",
+      "difficulty": "easy",
+      "subject": "chemistry",
+      "topic": "Periodic Table",
+      "text": "What is the atomic number of Carbon?",
+      "options": ["6", "12", "14", "8"],
+      "correctAnswer": 0,
+      "explanation": "Carbon has 6 protons, so its atomic number is 6",
+      "points": 1,
+      "timeLimit": 30
+    },
+    {
+      "id": 7,
+      "testId": 4,
+      "type": "mcq",
+      "difficulty": "medium",
+      "subject": "english",
+      "topic": "Grammar",
+      "text": "Choose the correct sentence:",
+      "options": [
+        "She don't like apples",
+        "She doesn't likes apples",
+        "She doesn't like apples",
+        "She don't likes apples"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Third person singular requires 'doesn't' + base form of verb",
+      "points": 1,
+      "timeLimit": 45
+    },
+    {
+      "id": 8,
+      "testId": 5,
+      "type": "programming",
+      "difficulty": "easy",
+      "subject": "programming",
+      "topic": "Python",
+      "text": "What is the output of print(2 + 3 * 4)?",
+      "options": ["20", "14", "24", "Error"],
+      "correctAnswer": 1,
+      "explanation": "Multiplication has higher precedence: 3*4=12, then 2+12=14",
+      "points": 1,
+      "timeLimit": 60
+    },
+    {
+      "id": 9,
+      "testId": 6,
+      "type": "truefalse",
+      "difficulty": "easy",
+      "subject": "biology",
+      "topic": "Cells",
+      "text": "Mitochondria are the powerhouse of the cell",
+      "options": ["True", "False"],
+      "correctAnswer": 0,
+      "explanation": "Mitochondria produce energy (ATP) for the cell",
+      "points": 1,
+      "timeLimit": 30
+    },
+    {
+      "id": 10,
+      "testId": 7,
+      "type": "fillblank",
+      "difficulty": "medium",
+      "subject": "mathematics",
+      "topic": "Geometry",
+      "text": "The area of a circle with radius 7 is ____",
+      "correctAnswer": "153.94",
+      "explanation": "Area = πr² = 3.14159 * 49 ≈ 153.94",
+      "points": 2,
+      "timeLimit": 90
+    }
+  ],
+  "questionTypes": {
+    "mcq": "Multiple Choice Question",
+    "truefalse": "True/False",
+    "fillblank": "Fill in the Blank",
+    "programming": "Programming Question",
+    "essay": "Essay Question"
+  },
+  "difficultyLevels": {
+    "easy": {
+      "points": 1,
+      "timeLimit": 60
+    },
+    "medium": {
+      "points": 2,
+      "timeLimit": 90
+    },
+    "hard": {
+      "points": 3,
+      "timeLimit": 120
+    }
+  }
+}

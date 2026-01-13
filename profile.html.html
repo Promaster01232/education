@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - AI Learning Platform</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>Profile</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="profile.html" class="active"><i class="fas fa-user"></i> Profile</a></li>
+                <li><a href="ai-tutor.html"><i class="fas fa-robot"></i> AI Tutor</a></li>
+                <li><a href="courses.html"><i class="fas fa-book"></i> Courses</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="profile-container">
+        <!-- Profile Header -->
+        <div class="profile-header">
+            <div class="profile-avatar">
+                <div class="avatar-large">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <button class="btn-change-avatar">
+                    <i class="fas fa-camera"></i>
+                </button>
+            </div>
+            <div class="profile-info">
+                <h1 id="student-name">John Doe</h1>
+                <p class="student-level">Intermediate Learner</p>
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <span class="stat-value" id="courses-count">5</span>
+                        <span class="stat-label">Courses</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="tests-count">12</span>
+                        <span class="stat-label">Tests</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="streak-count">7</span>
+                        <span class="stat-label">Day Streak</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="points-count">1250</span>
+                        <span class="stat-label">Points</span>
+                    </div>
+                </div>
+            </div>
+            <div class="profile-actions">
+                <button class="btn-action" id="edit-profile">
+                    <i class="fas fa-edit"></i> Edit Profile
+                </button>
+                <button class="btn-action" id="settings">
+                    <i class="fas fa-cog"></i> Settings
+                </button>
+            </div>
+        </div>
+
+        <!-- Profile Tabs -->
+        <div class="profile-tabs">
+            <button class="profile-tab active" data-tab="overview">Overview</button>
+            <button class="profile-tab" data-tab="courses">My Courses</button>
+            <button class="profile-tab" data-tab="performance">Performance</button>
+            <button class="profile-tab" data-tab="achievements">Achievements</button>
+            <button class="profile-tab" data-tab="settings">Account Settings</button>
+        </div>
+
+        <!-- Overview Tab -->
+        <div class="tab-content active" id="overview-tab">
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <h3><i class="fas fa-info-circle"></i> Personal Information</h3>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span class="info-label">Full Name:</span>
+                            <span class="info-value" id="full-name">John Doe</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value" id="email">john.doe@example.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Education Level:</span>
+                            <span class="info-value" id="education-level">College Student</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Interests:</span>
+                            <span class="info-value" id="interests">Mathematics, Science, Programming</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Joined Date:</span>
+                            <span class="info-value" id="joined-date">October 1, 2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <h3><i class="fas fa-chart-line"></i> Learning Progress</h3>
+                    <div class="progress-chart">
+                        <!-- Progress chart would go here -->
+                        <div class="chart-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                            <p>Learning Progress Over Time</p>
+                        </div>
+                    </div>
+                    <div class="progress-stats">
+                        <div class="progress-stat">
+                            <span class="stat-label">Completion Rate</span>
+                            <span class="stat-value">65%</span>
+                        </div>
+                        <div class="progress-stat">
+                            <span class="stat-label">Avg. Score</span>
+                            <span class="stat-value">78%</span>
+                        </div>
+                        <div class="progress-stat">
+                            <span class="stat-label">Study Hours</span>
+                            <span class="stat-value">45h</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <h3><i class="fas fa-calendar-alt"></i> Recent Activity</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <i class="fas fa-robot"></i>
+                            <div class="activity-details">
+                                <p>AI Tutor Session - Asked about photosynthesis</p>
+                                <span class="activity-time">2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <i class="fas fa-file-alt"></i>
+                            <div class="activity-details">
+                                <p>Completed Mathematics Test - Score: 85%</p>
+                                <span class="activity-time">Yesterday</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <i class="fas fa-book"></i>
+                            <div class="activity-details">
+                                <p>Finished Algebra Course Chapter 3</p>
+                                <span class="activity-time">2 days ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <i class="fas fa-trophy"></i>
+                            <div class="activity-details">
+                                <p>Earned "Fast Learner" Badge</p>
+                                <span class="activity-time">3 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Courses Tab -->
+        <div class="tab-content" id="courses-tab">
+            <h2>My Enrolled Courses</h2>
+            <div class="enrolled-courses" id="enrolled-courses">
+                <!-- Enrolled courses will be loaded here -->
+            </div>
+        </div>
+
+        <!-- Performance Tab -->
+        <div class="tab-content" id="performance-tab">
+            <h2>Performance Analytics</h2>
+            <div class="performance-grid">
+                <div class="performance-card">
+                    <h3><i class="fas fa-chart-bar"></i> Test Scores</h3>
+                    <div class="score-trend">
+                        <!-- Score trend chart would go here -->
+                    </div>
+                </div>
+                <div class="performance-card">
+                    <h3><i class="fas fa-clock"></i> Study Time Analysis</h3>
+                    <div class="time-analysis">
+                        <!-- Time analysis would go here -->
+                    </div>
+                </div>
+                <div class="performance-card">
+                    <h3><i class="fas fa-book"></i> Subject-wise Performance</h3>
+                    <div class="subject-performance">
+                        <!-- Subject performance would go here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Achievements Tab -->
+        <div class="tab-content" id="achievements-tab">
+            <h2>Your Achievements & Badges</h2>
+            <div class="achievements-grid">
+                <div class="badge-card earned">
+                    <div class="badge-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="badge-info">
+                        <h3>Fast Learner</h3>
+                        <p>Complete 5 courses in record time</p>
+                    </div>
+                </div>
+                <div class="badge-card earned">
+                    <div class="badge-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="badge-info">
+                        <h3>Test Master</h3>
+                        <p>Score 90%+ in 3 consecutive tests</p>
+                    </div>
+                </div>
+                <div class="badge-card earned">
+                    <div class="badge-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="badge-info">
+                        <h3>Problem Solver</h3>
+                        <p>Solve 100+ practice questions</p>
+                    </div>
+                </div>
+                <div class="badge-card locked">
+                    <div class="badge-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="badge-info">
+                        <h3>AI Tutor Pro</h3>
+                        <p>Ask 50+ questions to AI Tutor</p>
+                        <span class="progress-text">15/50</span>
+                    </div>
+                </div>
+                <div class="badge-card locked">
+                    <div class="badge-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <div class="badge-info">
+                        <h3>Streak Master</h3>
+                        <p>Maintain 30-day study streak</p>
+                        <span class="progress-text">7/30</span>
+                    </div>
+                </div>
+                <div class="badge-card locked">
+                    <div class="badge-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="badge-info">
+                        <h3>Course Complete</h3>
+                        <p>Complete 10 courses</p>
+                        <span class="progress-text">5/10</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Settings Tab -->
+        <div class="tab-content" id="settings-tab">
+            <div class="settings-grid">
+                <div class="settings-card">
+                    <h3><i class="fas fa-user-cog"></i> Profile Settings</h3>
+                    <form id="profile-form">
+                        <div class="form-group">
+                            <label for="profile-name">Full Name</label>
+                            <input type="text" id="profile-name" value="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="profile-email">Email Address</label>
+                            <input type="email" id="profile-email" value="john.doe@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="profile-education">Education Level</label>
+                            <select id="profile-education">
+                                <option value="school">School Student</option>
+                                <option value="college" selected>College Student</option>
+                                <option value="professional">Working Professional</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-save">
+                            <i class="fas fa-save"></i> Save Changes
+                        </button>
+                    </form>
+                </div>
+
+                <div class="settings-card">
+                    <h3><i class="fas fa-lock"></i> Security</h3>
+                    <form id="password-form">
+                        <div class="form-group">
+                            <label for="current-password">Current Password</label>
+                            <input type="password" id="current-password">
+                        </div>
+                        <div class="form-group">
+                            <label for="new-password">New Password</label>
+                            <input type="password" id="new-password">
+                        </div>
+                        <div class="form-group">
+                            <label for="confirm-password">Confirm New Password</label>
+                            <input type="password" id="confirm-password">
+                        </div>
+                        <button type="submit" class="btn-change-password">
+                            <i class="fas fa-key"></i> Change Password
+                        </button>
+                    </form>
+                </div>
+
+                <div class="settings-card">
+                    <h3><i class="fas fa-bell"></i> Notifications</h3>
+                    <div class="notification-settings">
+                        <label class="checkbox">
+                            <input type="checkbox" checked>
+                            <span>Study reminders</span>
+                        </label>
+                        <label class="checkbox">
+                            <input type="checkbox" checked>
+                            <span>Test notifications</span>
+                        </label>
+                        <label class="checkbox">
+                            <input type="checkbox">
+                            <span>Course updates</span>
+                        </label>
+                        <label class="checkbox">
+                            <input type="checkbox" checked>
+                            <span>AI tutor availability</span>
+                        </label>
+                        <label class="checkbox">
+                            <input type="checkbox">
+                            <span>Marketing emails</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="settings-card">
+                    <h3><i class="fas fa-palette"></i> Appearance</h3>
+                    <div class="theme-settings">
+                        <label class="radio">
+                            <input type="radio" name="theme" value="light" checked>
+                            <span>Light Mode</span>
+                        </label>
+                        <label class="radio">
+                            <input type="radio" name="theme" value="dark">
+                            <span>Dark Mode</span>
+                        </label>
+                        <label class="radio">
+                            <input type="radio" name="theme" value="auto">
+                            <span>System Default</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

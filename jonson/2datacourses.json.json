@@ -1,0 +1,172 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Mathematics Masterclass",
+      "description": "Complete mathematics course from basics to advanced concepts",
+      "category": "mathematics",
+      "subjects": ["Algebra", "Calculus", "Geometry", "Statistics"],
+      "level": "intermediate",
+      "duration": "40 hours",
+      "lectures": 120,
+      "instructor": "Dr. Sarah Johnson",
+      "rating": 4.5,
+      "students": 2450,
+      "price": 0,
+      "features": [
+        "Interactive lessons",
+        "AI-powered practice",
+        "Step-by-step solutions",
+        "Progress tracking"
+      ],
+      "syllabus": [
+        {
+          "week": 1,
+          "title": "Algebra Fundamentals",
+          "topics": ["Linear Equations", "Quadratic Equations", "Polynomials"]
+        },
+        {
+          "week": 2,
+          "title": "Calculus Basics",
+          "topics": ["Limits", "Derivatives", "Integration"]
+        },
+        {
+          "week": 3,
+          "title": "Advanced Topics",
+          "topics": ["Trigonometry", "Geometry", "Statistics"]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Physics for Beginners",
+      "description": "Learn fundamental physics concepts with real-world applications",
+      "category": "science",
+      "subjects": ["Mechanics", "Thermodynamics", "Electromagnetism"],
+      "level": "beginner",
+      "duration": "30 hours",
+      "lectures": 80,
+      "instructor": "Prof. Michael Chen",
+      "rating": 4.3,
+      "students": 1800,
+      "price": 0,
+      "features": [
+        "Interactive simulations",
+        "Lab experiments",
+        "Problem-solving sessions",
+        "Concept visualization"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Python Programming",
+      "description": "Learn Python from scratch to build real-world applications",
+      "category": "programming",
+      "subjects": ["Python Basics", "Data Structures", "Web Development"],
+      "level": "beginner",
+      "duration": "35 hours",
+      "lectures": 100,
+      "instructor": "Alex Johnson",
+      "rating": 4.8,
+      "students": 3200,
+      "price": 0,
+      "features": [
+        "Hands-on coding",
+        "Project-based learning",
+        "Code reviews",
+        "Real-world projects"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "English Grammar Mastery",
+      "description": "Master English grammar and writing skills for academic and professional success",
+      "category": "english",
+      "subjects": ["Grammar", "Writing", "Vocabulary", "Communication"],
+      "level": "intermediate",
+      "duration": "25 hours",
+      "lectures": 70,
+      "instructor": "Emma Wilson",
+      "rating": 4.2,
+      "students": 1500,
+      "price": 0,
+      "features": [
+        "Grammar exercises",
+        "Writing practice",
+        "Speaking sessions",
+        "Vocabulary building"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "JEE Mathematics Preparation",
+      "description": "Complete preparation for JEE mathematics with advanced problem-solving",
+      "category": "jee",
+      "subjects": ["Advanced Mathematics", "Problem Solving", "Exam Strategies"],
+      "level": "advanced",
+      "duration": "60 hours",
+      "lectures": 180,
+      "instructor": "Prof. Rajesh Kumar",
+      "rating": 4.9,
+      "students": 3500,
+      "price": 0,
+      "features": [
+        "JEE pattern questions",
+        "Time management",
+        "Mock tests",
+        "Previous year papers"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "description": "Algebra, Calculus, Geometry, Statistics",
+      "icon": "fas fa-calculator",
+      "courseCount": 15
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "description": "Physics, Chemistry, Biology",
+      "icon": "fas fa-flask",
+      "courseCount": 12
+    },
+    {
+      "id": "programming",
+      "name": "Programming",
+      "description": "Python, Web Development, Data Science",
+      "icon": "fas fa-code",
+      "courseCount": 18
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "description": "Grammar, Writing, Communication",
+      "icon": "fas fa-language",
+      "courseCount": 8
+    },
+    {
+      "id": "jee",
+      "name": "JEE Preparation",
+      "description": "Engineering entrance exam preparation",
+      "icon": "fas fa-graduation-cap",
+      "courseCount": 10
+    },
+    {
+      "id": "neet",
+      "name": "NEET Preparation",
+      "description": "Medical entrance exam preparation",
+      "icon": "fas fa-stethoscope",
+      "courseCount": 8
+    },
+    {
+      "id": "upsc",
+      "name": "UPSC Preparation",
+      "description": "Civil services exam preparation",
+      "icon": "fas fa-landmark",
+      "courseCount": 6
+    }
+  ]
+}

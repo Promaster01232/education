@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tutor - Your Personal Teacher</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/ai-tutor.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>AI Tutor</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="ai-tutor.html" class="active"><i class="fas fa-robot"></i> AI Tutor</a></li>
+                <li><a href="doubt-solver.html"><i class="fas fa-question-circle"></i> Doubt Solver</a></li>
+                <li><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container ai-tutor-container">
+        <div class="ai-header">
+            <div class="ai-profile">
+                <div class="ai-avatar-large">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="ai-info">
+                    <h1>Your AI Tutor</h1>
+                    <p class="ai-subtitle">Always ready to help you learn</p>
+                    <div class="ai-status">
+                        <span class="status-dot online"></span>
+                        <span>Online</span>
+                    </div>
+                </div>
+            </div>
+            <div class="ai-controls">
+                <button class="btn-control" id="clear-chat">
+                    <i class="fas fa-trash"></i> Clear Chat
+                </button>
+                <button class="btn-control" id="voice-input">
+                    <i class="fas fa-microphone"></i> Voice
+                </button>
+                <button class="btn-control" id="change-subject">
+                    <i class="fas fa-book"></i> Change Subject
+                </button>
+            </div>
+        </div>
+
+        <div class="subject-selector">
+            <h3>Select Subject:</h3>
+            <div class="subject-buttons">
+                <button class="subject-btn active" data-subject="general">General</button>
+                <button class="subject-btn" data-subject="math">Mathematics</button>
+                <button class="subject-btn" data-subject="science">Science</button>
+                <button class="subject-btn" data-subject="english">English</button>
+                <button class="subject-btn" data-subject="programming">Programming</button>
+            </div>
+        </div>
+
+        <div class="chat-container">
+            <div class="chat-messages" id="chat-messages">
+                <!-- Messages will be added here by JavaScript -->
+                <div class="message ai-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Hello! I'm your AI Tutor. I can help you with:</p>
+                        <ul>
+                            <li>📚 Homework and assignments</li>
+                            <li>🔍 Concept explanations</li>
+                            <li>📝 Step-by-step solutions</li>
+                            <li>🎯 Exam preparation</li>
+                        </ul>
+                        <p>What would you like to learn today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quick-questions">
+                <p>Quick Questions:</p>
+                <button class="quick-btn" data-question="Explain Newton's laws of motion">Newton's Laws</button>
+                <button class="quick-btn" data-question="Solve: 2x + 5 = 15">Algebra Problem</button>
+                <button class="quick-btn" data-question="What is photosynthesis?">Photosynthesis</button>
+                <button class="quick-btn" data-question="Explain HTML and CSS">HTML/CSS Basics</button>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="input-group">
+                    <input type="text" 
+                           id="message-input" 
+                           placeholder="Type your question here... (Press Enter to send)"
+                           autocomplete="off">
+                    <button id="send-btn">
+                        <i class="fas fa-paper-plane"></i> Send
+                    </button>
+                </div>
+                <div class="input-options">
+                    <button class="option-btn" id="upload-image">
+                        <i class="fas fa-image"></i> Upload Image
+                    </button>
+                    <button class="option-btn" id="attach-file">
+                        <i class="fas fa-paperclip"></i> Attach File
+                    </button>
+                    <button class="option-btn" id="speak-question">
+                        <i class="fas fa-microphone"></i> Speak
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="ai-features">
+            <h3>AI Tutor Features:</h3>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-clock"></i>
+                    <h4>24/7 Available</h4>
+                    <p>Always ready to help</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-language"></i>
+                    <h4>Multilingual</h4>
+                    <p>English, Hindi & more</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Adaptive Learning</h4>
+                    <p>Adjusts to your level</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-history"></i>
+                    <h4>Chat History</h4>
+                    <p>Save all conversations</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/ai-tutor.js"></script>
+</body>
+</html>

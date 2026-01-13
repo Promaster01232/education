@@ -1,0 +1,204 @@
+{
+  "exams": [
+    {
+      "id": 1,
+      "name": "JEE Main",
+      "fullName": "Joint Entrance Examination Main",
+      "description": "Engineering entrance exam for NITs, IIITs, and other engineering colleges",
+      "category": "engineering",
+      "levels": ["Main", "Advanced"],
+      "subjects": ["Physics", "Chemistry", "Mathematics"],
+      "duration": "3 hours",
+      "totalMarks": 300,
+      "website": "https://jeemain.nta.nic.in",
+      "importantDates": [
+        {
+          "event": "Application Start",
+          "date": "November 2024"
+        },
+        {
+          "event": "Exam Date",
+          "date": "January 2025"
+        }
+      ],
+      "syllabus": [
+        "Physics: Mechanics, Thermodynamics, Optics, Modern Physics",
+        "Chemistry: Physical, Organic, Inorganic Chemistry",
+        "Mathematics: Algebra, Calculus, Coordinate Geometry"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "NEET",
+      "fullName": "National Eligibility cum Entrance Test",
+      "description": "Medical entrance exam for MBBS, BDS, and other medical courses",
+      "category": "medical",
+      "levels": ["UG"],
+      "subjects": ["Physics", "Chemistry", "Biology"],
+      "duration": "3 hours 20 minutes",
+      "totalMarks": 720,
+      "website": "https://neet.nta.nic.in",
+      "importantDates": [
+        {
+          "event": "Application Start",
+          "date": "December 2024"
+        },
+        {
+          "event": "Exam Date",
+          "date": "May 2025"
+        }
+      ],
+      "syllabus": [
+        "Physics: Class 11 & 12 Syllabus",
+        "Chemistry: Class 11 & 12 Syllabus",
+        "Biology: Class 11 & 12 Syllabus"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "UPSC CSE",
+      "fullName": "Union Public Service Commission Civil Services Examination",
+      "description": "Civil services exam for IAS, IPS, IFS, and other central services",
+      "category": "civil_services",
+      "levels": ["Prelims", "Mains", "Interview"],
+      "subjects": ["General Studies", "Optional Subject", "Essay"],
+      "duration": "Multiple days",
+      "totalMarks": 2025,
+      "website": "https://upsc.gov.in",
+      "importantDates": [
+        {
+          "event": "Notification",
+          "date": "February 2025"
+        },
+        {
+          "event": "Prelims Exam",
+          "date": "May 2025"
+        }
+      ],
+      "syllabus": [
+        "Prelims: General Studies, CSAT",
+        "Mains: 9 Papers including Essay and Optional",
+        "Interview: Personality Test"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "SSC CGL",
+      "fullName": "Staff Selection Commission Combined Graduate Level",
+      "description": "Government job exam for various graduate level posts",
+      "category": "government_jobs",
+      "levels": ["Tier I", "Tier II", "Tier III", "Tier IV"],
+      "subjects": ["General Intelligence", "General Awareness", "Quantitative Aptitude", "English"],
+      "duration": "1 hour each tier",
+      "totalMarks": "Varies by tier",
+      "website": "https://ssc.nic.in",
+      "importantDates": [
+        {
+          "event": "Notification",
+          "date": "April 2025"
+        },
+        {
+          "event": "Tier I Exam",
+          "date": "June 2025"
+        }
+      ],
+      "syllabus": [
+        "General Intelligence & Reasoning",
+        "General Awareness",
+        "Quantitative Aptitude",
+        "English Comprehension"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "CAT",
+      "fullName": "Common Admission Test",
+      "description": "MBA entrance exam for IIMs and other business schools",
+      "category": "management",
+      "levels": ["Single Level"],
+      "subjects": ["Verbal Ability", "Quantitative Aptitude", "Data Interpretation", "Logical Reasoning"],
+      "duration": "2 hours",
+      "totalMarks": 300,
+      "website": "https://iimcat.ac.in",
+      "importantDates": [
+        {
+          "event": "Registration Start",
+          "date": "August 2024"
+        },
+        {
+          "event": "Exam Date",
+          "date": "November 2024"
+        }
+      ],
+      "syllabus": [
+        "Verbal Ability & Reading Comprehension",
+        "Quantitative Ability",
+        "Data Interpretation & Logical Reasoning"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "engineering",
+      "name": "Engineering",
+      "exams": ["JEE Main", "JEE Advanced", "BITSAT", "VITEEE"],
+      "icon": "fas fa-cogs"
+    },
+    {
+      "id": "medical",
+      "name": "Medical",
+      "exams": ["NEET", "AIIMS", "JIPMER"],
+      "icon": "fas fa-stethoscope"
+    },
+    {
+      "id": "civil_services",
+      "name": "Civil Services",
+      "exams": ["UPSC CSE", "State PSC"],
+      "icon": "fas fa-landmark"
+    },
+    {
+      "id": "government_jobs",
+      "name": "Government Jobs",
+      "exams": ["SSC CGL", "Banking", "Railway"],
+      "icon": "fas fa-briefcase"
+    },
+    {
+      "id": "management",
+      "name": "Management",
+      "exams": ["CAT", "MAT", "XAT"],
+      "icon": "fas fa-chart-line"
+    },
+    {
+      "id": "defense",
+      "name": "Defense",
+      "exams": ["NDA", "CDS", "AFCAT"],
+      "icon": "fas fa-shield-alt"
+    }
+  ],
+  "preparationTips": {
+    "general": [
+      "Create a study schedule and stick to it",
+      "Practice previous year question papers",
+      "Take regular mock tests",
+      "Focus on weak areas",
+      "Maintain physical and mental health"
+    ],
+    "subjectSpecific": {
+      "Mathematics": [
+        "Practice daily with time limits",
+        "Learn shortcuts and formulas",
+        "Focus on accuracy"
+      ],
+      "Science": [
+        "Understand concepts thoroughly",
+        "Practice numerical problems",
+        "Revise regularly"
+      ],
+      "General Awareness": [
+        "Read newspapers daily",
+        "Follow current affairs",
+        "Make notes of important events"
+      ]
+    }
+  }
+}

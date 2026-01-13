@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AI Learning Platform</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>Dashboard</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="dashboard.html" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="ai-tutor.html"><i class="fas fa-robot"></i> AI Tutor</a></li>
+                <li><a href="courses.html"><i class="fas fa-book"></i> Courses</a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+                <li><a href="#" class="btn-logout" id="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <div class="sidebar">
+            <div class="user-profile">
+                <div class="avatar">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <h3 id="username">Student Name</h3>
+                <p class="user-level">Intermediate Learner</p>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 65%"></div>
+                </div>
+                <p class="progress-text">65% Profile Complete</p>
+            </div>
+
+            <ul class="sidebar-menu">
+                <li><a href="dashboard.html" class="active"><i class="fas fa-tachometer-alt"></i> Overview</a></li>
+                <li><a href="study-plan.html"><i class="fas fa-calendar-alt"></i> Study Plan</a></li>
+                <li><a href="courses.html"><i class="fas fa-book"></i> My Courses</a></li>
+                <li><a href="tests.html"><i class="fas fa-file-alt"></i> Tests & Exams</a></li>
+                <li><a href="test-result.html"><i class="fas fa-chart-bar"></i> Performance</a></li>
+                <li><a href="career-guidance.html"><i class="fas fa-briefcase"></i> Career Guidance</a></li>
+                <li><a href="profile.html"><i class="fas fa-cog"></i> Settings</a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <!-- Welcome Section -->
+            <div class="welcome-section">
+                <h1>Welcome back, <span id="greeting-name">Student</span>! 👋</h1>
+                <p>Here's your personalized learning dashboard</p>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #4CAF50;">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Active Courses</h3>
+                        <p class="stat-number" id="active-courses">5</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #2196F3;">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Avg. Score</h3>
+                        <p class="stat-number" id="avg-score">78%</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #FF9800;">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Study Hours</h3>
+                        <p class="stat-number" id="study-hours">24h</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #9C27B0;">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>Streak</h3>
+                        <p class="stat-number" id="streak-days">7 days</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Today's Plan -->
+            <div class="dashboard-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-calendar-day"></i> Today's Plan</h2>
+                    <button class="btn-view-all" onclick="window.location.href='study-plan.html'">View Full Plan</button>
+                </div>
+                <div class="plan-items">
+                    <div class="plan-item">
+                        <div class="plan-time">09:00 AM</div>
+                        <div class="plan-details">
+                            <h3>Mathematics Practice</h3>
+                            <p>Algebra: Quadratic Equations</p>
+                        </div>
+                        <span class="plan-status completed">Completed</span>
+                    </div>
+                    <div class="plan-item">
+                        <div class="plan-time">11:00 AM</div>
+                        <div class="plan-details">
+                            <h3>Physics Chapter</h3>
+                            <p>Newton's Laws of Motion</p>
+                        </div>
+                        <span class="plan-status pending">In Progress</span>
+                    </div>
+                    <div class="plan-item">
+                        <div class="plan-time">02:00 PM</div>
+                        <div class="plan-details">
+                            <h3>English Practice</h3>
+                            <p>Grammar: Tenses & Articles</p>
+                        </div>
+                        <span class="plan-status upcoming">Upcoming</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="dashboard-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-history"></i> Recent Activity</h2>
+                </div>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="activity-details">
+                            <h3>AI Tutor Session</h3>
+                            <p>Asked about photosynthesis in plants</p>
+                            <span class="activity-time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <div class="activity-details">
+                            <h3>Test Completed</h3>
+                            <p>Mathematics Quiz: Scored 85%</p>
+                            <span class="activity-time">Yesterday</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="activity-details">
+                            <h3>Course Progress</h3>
+                            <p>Completed Chapter 3 in Python Course</p>
+                            <span class="activity-time">2 days ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="dashboard-section">
+                <h2><i class="fas fa-bolt"></i> Quick Actions</h2>
+                <div class="quick-actions">
+                    <a href="ai-tutor.html" class="quick-action">
+                        <i class="fas fa-robot"></i>
+                        <span>Ask AI Tutor</span>
+                    </a>
+                    <a href="tests.html" class="quick-action">
+                        <i class="fas fa-play"></i>
+                        <span>Start Test</span>
+                    </a>
+                    <a href="doubt-solver.html" class="quick-action">
+                        <i class="fas fa-question-circle"></i>
+                        <span>Solve Doubt</span>
+                    </a>
+                    <a href="study-plan.html" class="quick-action">
+                        <i class="fas fa-calendar-plus"></i>
+                        <span>Add Study Time</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

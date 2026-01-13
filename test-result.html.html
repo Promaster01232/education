@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Results - AI Learning Platform</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/test.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <span>Test Results</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="tests.html"><i class="fas fa-file-alt"></i> Tests</a></li>
+                <li><a href="test-result.html" class="active"><i class="fas fa-chart-bar"></i> Results</a></li>
+                <li><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="test-results-container">
+        <!-- Result Header -->
+        <div class="result-header">
+            <div class="result-title">
+                <h1>Test Results</h1>
+                <p>Mathematics Topic Test - Algebra</p>
+            </div>
+            <div class="result-actions">
+                <button class="btn-action" id="download-result">
+                    <i class="fas fa-download"></i> Download PDF
+                </button>
+                <button class="btn-action" id="share-result">
+                    <i class="fas fa-share-alt"></i> Share
+                </button>
+                <button class="btn-action" onclick="window.location.href='tests.html'">
+                    <i class="fas fa-redo"></i> Take Another Test
+                </button>
+            </div>
+        </div>
+
+        <!-- Score Card -->
+        <div class="score-card">
+            <div class="score-main">
+                <div class="score-circle">
+                    <div class="circle-progress">
+                        <svg width="120" height="120" viewBox="0 0 120 120">
+                            <circle cx="60" cy="60" r="54" fill="none" stroke="#e0e0e0" stroke-width="12"></circle>
+                            <circle cx="60" cy="60" r="54" fill="none" stroke="#4CAF50" stroke-width="12" 
+                                    stroke-linecap="round" stroke-dasharray="339.292" stroke-dashoffset="67.858"></circle>
+                        </svg>
+                        <div class="score-value">80%</div>
+                    </div>
+                </div>
+                <div class="score-details">
+                    <h2>Great Job! You scored 80%</h2>
+                    <div class="score-breakdown">
+                        <div class="breakdown-item">
+                            <span class="label">Correct Answers</span>
+                            <span class="value">16/20</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="label">Time Taken</span>
+                            <span class="value">24:30 / 30:00</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="label">Accuracy</span>
+                            <span class="value">85%</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span class="label">Rank</span>
+                            <span class="value">Top 15%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="score-badges">
+                <div class="badge">
+                    <i class="fas fa-bolt"></i>
+                    <span>Fast Solver</span>
+                </div>
+                <div class="badge">
+                    <i class="fas fa-brain"></i>
+                    <span>Problem Solver</span>
+                </div>
+                <div class="badge">
+                    <i class="fas fa-star"></i>
+                    <span>Accuracy Master</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Analysis -->
+        <div class="detailed-analysis">
+            <h2><i class="fas fa-chart-line"></i> Detailed Analysis</h2>
+            <div class="analysis-grid">
+                <div class="analysis-card">
+                    <h3>Topic-wise Performance</h3>
+                    <div class="topic-performance">
+                        <div class="topic-item">
+                            <span class="topic-name">Linear Equations</span>
+                            <div class="topic-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 90%"></div>
+                                </div>
+                                <span class="topic-score">90%</span>
+                            </div>
+                        </div>
+                        <div class="topic-item">
+                            <span class="topic-name">Quadratic Equations</span>
+                            <div class="topic-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 85%"></div>
+                                </div>
+                                <span class="topic-score">85%</span>
+                            </div>
+                        </div>
+                        <div class="topic-item">
+                            <span class="topic-name">Polynomials</span>
+                            <div class="topic-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 75%"></div>
+                                </div>
+                                <span class="topic-score">75%</span>
+                            </div>
+                        </div>
+                        <div class="topic-item">
+                            <span class="topic-name">Inequalities</span>
+                            <div class="topic-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 60%"></div>
+                                </div>
+                                <span class="topic-score">60%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analysis-card">
+                    <h3>Time Management</h3>
+                    <div class="time-analysis">
+                        <div class="time-item">
+                            <span class="time-label">Average Time per Question</span>
+                            <span class="time-value">1:13 min</span>
+                        </div>
+                        <div class="time-item">
+                            <span class="time-label">Fastest Question</span>
+                            <span class="time-value">0:45 min</span>
+                        </div>
+                        <div class="time-item">
+                            <span class="time-label">Slowest Question</span>
+                            <span class="time-value">3:20 min</span>
+                        </div>
+                        <div class="time-item">
+                            <span class="time-label">Review Time</span>
+                            <span class="time-value">5:30 min</span>
+                        </div>
+                    </div>
+                    <div class="time-chart">
+                        <!-- Time chart visualization would go here -->
+                        <div class="chart-placeholder">
+                            <i class="fas fa-chart-bar"></i>
+                            <p>Time Distribution Chart</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analysis-card">
+                    <h3>Difficulty Analysis</h3>
+                    <div class="difficulty-analysis">
+                        <div class="difficulty-item">
+                            <span class="difficulty-label">Easy Questions</span>
+                            <div class="difficulty-stats">
+                                <span class="difficulty-count">8/8 correct</span>
+                                <span class="difficulty-percent">100%</span>
+                            </div>
+                        </div>
+                        <div class="difficulty-item">
+                            <span class="difficulty-label">Medium Questions</span>
+                            <div class="difficulty-stats">
+                                <span class="difficulty-count">6/8 correct</span>
+                                <span class="difficulty-percent">75%</span>
+                            </div>
+                        </div>
+                        <div class="difficulty-item">
+                            <span class="difficulty-label">Hard Questions</span>
+                            <div class="difficulty-stats">
+                                <span class="difficulty-count">2/4 correct</span>
+                                <span class="difficulty-percent">50%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="difficulty-insight">
+                        <h4><i class="fas fa-lightbulb"></i> Insight</h4>
+                        <p>You excel at easy and medium questions. Focus on practicing hard-level questions to improve.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI Recommendations -->
+        <div class="ai-recommendations-section">
+            <div class="recommendation-header">
+                <i class="fas fa-robot"></i>
+                <h2>AI Improvement Recommendations</h2>
+            </div>
+            <div class="recommendation-content">
+                <div class="recommendation-card">
+                    <h3><i class="fas fa-book"></i> Study These Topics</h3>
+                    <ul>
+                        <li><strong>Inequalities:</strong> Practice solving complex inequality problems</li>
+                        <li><strong>Polynomial Functions:</strong> Review polynomial graphs and properties</li>
+                        <li><strong>Word Problems:</strong> Practice algebraic word problems</li>
+                    </ul>
+                    <button class="btn-study" onclick="window.location.href='courses.html'">
+                        <i class="fas fa-play"></i> Start Learning
+                    </button>
+                </div>
+                <div class="recommendation-card">
+                    <h3><i class="fas fa-file-alt"></i> Practice Tests</h3>
+                    <ul>
+                        <li>Algebra Advanced Practice Test</li>
+                        <li>Inequalities Mastery Test</li>
+                        <li>Complete Mathematics Revision</li>
+                    </ul>
+                    <button class="btn-practice" onclick="window.location.href='tests.html'">
+                        <i class="fas fa-play"></i> Take Practice Test
+                    </button>
+                </div>
+                <div class="recommendation-card">
+                    <h3><i class="fas fa-calendar-alt"></i> Study Plan</h3>
+                    <p>Based on your performance, here's a suggested study plan:</p>
+                    <div class="study-plan-suggestions">
+                        <div class="plan-item">
+                            <i class="fas fa-clock"></i>
+                            <span>30 min daily on inequalities</span>
+                        </div>
+                        <div class="plan-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Weekly revision of polynomials</span>
+                        </div>
+                        <div class="plan-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Take 2 practice tests per week</span>
+                        </div>
+                    </div>
+                    <button class="btn-plan" onclick="window.location.href='study-plan.html'">
+                        <i class="fas fa-calendar-plus"></i> Create Plan
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question Review -->
+        <div class="question-review">
+            <h2><i class="fas fa-list-ol"></i> Question Review</h2>
+            <div class="review-controls">
+                <button class="review-filter active" data-filter="all">All Questions</button>
+                <button class="review-filter" data-filter="incorrect">Incorrect Answers</button>
+                <button class="review-filter" data-filter="marked">Marked Questions</button>
+                <button class="review-filter" data-filter="difficult">Most Difficult</button>
+            </div>
+            <div class="review-questions" id="review-questions">
+                <!-- Questions will be loaded here -->
+            </div>
+        </div>
+
+        <!-- Performance Trend -->
+        <div class="performance-trend">
+            <h2><i class="fas fa-chart-line"></i> Performance Trend</h2>
+            <div class="trend-chart">
+                <!-- Chart would go here -->
+                <div class="chart-placeholder">
+                    <i class="fas fa-chart-line"></i>
+                    <p>Performance Trend Over Last 5 Tests</p>
+                    <div class="trend-stats">
+                        <div class="trend-up">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>Score improved by 15%</span>
+                        </div>
+                        <div class="trend-consistency">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Consistency: 85%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/test-result.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "password": "password123",
+      "role": "student",
+      "educationLevel": "college",
+      "interests": ["mathematics", "programming", "physics"],
+      "joinedDate": "2024-01-15",
+      "lastLogin": "2024-10-26",
+      "profile": {
+        "avatar": "https://randomuser.me/api/portraits/men/1.jpg",
+        "bio": "Passionate about learning and technology",
+        "location": "New Delhi, India",
+        "phone": "+91 9876543210"
+      },
+      "stats": {
+        "coursesEnrolled": 5,
+        "testsTaken": 12,
+        "totalStudyHours": 45,
+        "streak": 7,
+        "points": 1250,
+        "level": "intermediate"
+      },
+      "enrolledCourses": [1, 3, 5],
+      "achievements": [
+        {
+          "id": 1,
+          "name": "Fast Learner",
+          "description": "Complete 5 courses in record time",
+          "icon": "fas fa-bolt",
+          "earnedDate": "2024-02-20"
+        },
+        {
+          "id": 2,
+          "name": "Test Master",
+          "description": "Score 90%+ in 3 consecutive tests",
+          "icon": "fas fa-trophy",
+          "earnedDate": "2024-03-15"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Sarah Smith",
+      "email": "sarah.smith@example.com",
+      "password": "test123",
+      "role": "student",
+      "educationLevel": "school",
+      "interests": ["science", "english", "biology"],
+      "joinedDate": "2024-03-10",
+      "lastLogin": "2024-10-25",
+      "profile": {
+        "avatar": "https://randomuser.me/api/portraits/women/2.jpg",
+        "bio": "Aspiring doctor and science enthusiast",
+        "location": "Mumbai, India",
+        "phone": "+91 9876543211"
+      },
+      "stats": {
+        "coursesEnrolled": 3,
+        "testsTaken": 8,
+        "totalStudyHours": 32,
+        "streak": 14,
+        "points": 980,
+        "level": "beginner"
+      },
+      "enrolledCourses": [2, 4],
+      "achievements": [
+        {
+          "id": 3,
+          "name": "Consistent Learner",
+          "description": "Maintain 14-day study streak",
+          "icon": "fas fa-fire",
+          "earnedDate": "2024-10-25"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Dr. Sarah Johnson",
+      "email": "sarah.johnson@ailearning.com",
+      "password": "instructor123",
+      "role": "instructor",
+      "educationLevel": "phd",
+      "interests": ["mathematics", "education", "research"],
+      "joinedDate": "2023-12-01",
+      "lastLogin": "2024-10-26",
+      "profile": {
+        "avatar": "https://randomuser.me/api/portraits/women/3.jpg",
+        "bio": "PhD in Mathematics with 10+ years teaching experience",
+        "location": "Bangalore, India",
+        "phone": "+91 9876543212",
+        "qualifications": ["PhD Mathematics", "MSc Education"],
+        "specialization": "Advanced Mathematics, Calculus"
+      },
+      "stats": {
+        "coursesCreated": 3,
+        "studentsTaught": 2450,
+        "averageRating": 4.5,
+        "totalHoursContent": 120
+      },
+      "courses": [1],
+      "reviews": [
+        {
+          "student": "Rahul Kumar",
+          "rating": 5,
+          "comment": "Excellent teaching methodology",
+          "date": "2024-09-15"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Admin User",
+      "email": "admin@ailearning.com",
+      "password": "admin123",
+      "role": "admin",
+      "educationLevel": "masters",
+      "joinedDate": "2023-11-01",
+      "lastLogin": "2024-10-26",
+      "profile": {
+        "avatar": "https://randomuser.me/api/portraits/men/4.jpg",
+        "bio": "Platform Administrator",
+        "location": "Hyderabad, India"
+      },
+      "permissions": [
+        "manage_users",
+        "manage_courses",
+        "manage_content",
+        "view_analytics"
+      ]
+    }
+  ],
+  "userStats": {
+    "totalUsers": 2450,
+    "activeUsers": 1850,
+    "newUsersThisMonth": 125,
+    "userDistribution": {
+      "school": 800,
+      "college": 1200,
+      "professional": 350,
+      "other": 100
+    },
+    "engagement": {
+      "averageSessionTime": "45 minutes",
+      "dailyActiveUsers": 650,
+      "completionRate": "68%"
+    }
+  },
+  "roles": {
+    "student": {
+      "permissions": [
+        "enroll_courses",
+        "take_tests",
+        "access_ai_tutor",
+        "view_progress",
+        "save_content"
+      ]
+    },
+    "instructor": {
+      "permissions": [
+        "create_courses",
+        "upload_content",
+        "grade_assignments",
+        "view_student_progress",
+        "communicate_with_students"
+      ]
+    },
+    "admin": {
+      "permissions": [
+        "manage_all_users",
+        "manage_all_courses",
+        "platform_configuration",
+        "view_all_analytics",
+        "system_maintenance"
+      ]
+    }
+  },
+  "subscriptionPlans": {
+    "free": {
+      "name": "Free Plan",
+      "price": 0,
+      "features": [
+        "Access to basic courses",
+        "Limited AI tutor queries",
+        "Basic tests",
+        "Progress tracking"
+      ],
+      "limitations": [
+        "5 AI queries per day",
+        "Limited test attempts",
+        "Basic course access only"
+      ]
+    },
+    "premium": {
+      "name": "Premium Plan",
+      "price": 499,
+      "period": "monthly",
+      "features": [
+        "Unlimited course access",
+        "Unlimited AI tutor",
+        "Advanced tests and analytics",
+        "Personalized study plans",
+        "Career guidance",
+        "Downloadable content"
+      ]
+    },
+    "family": {
+      "name": "Family Plan",
+      "price": 999,
+      "period": "monthly",
+      "features": [
+        "Everything in Premium",
+        "Up to 4 users",
+        "Family progress tracking",
+        "Group study features"
+      ]
+    }
+  }
+}
